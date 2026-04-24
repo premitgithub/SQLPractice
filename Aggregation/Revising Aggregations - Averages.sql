@@ -1,0 +1,4 @@
+# Author: Prerana Mitra
+SELECT AVG(POPULATION)
+FROM CITY
+WHERE DISTRICT ='California'

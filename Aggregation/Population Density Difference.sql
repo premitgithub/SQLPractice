@@ -1,0 +1,3 @@
+# Author: Prerana Mitra
+SELECT MAX(POPULATION) - MIN(POPULATION)
+FROM CITY

@@ -1,0 +1,3 @@
+# Author: Prerana Mitra
+SELECT FLOOR(AVG(POPULATION))
+FROM CITY
